@@ -248,3 +248,6 @@ footer { padding: 32px 0 48px; color: var(--mute); font-size: 13px; }
 @media (max-width: 600px) { .nav-long { display: none; } .nav-short { display: inline; } }
 
 .mark-star { width: 9px; height: 9px; fill: currentColor; margin: 0 0.32em 0 0.14em; }
+
+/* Avoid single-word last lines in paragraphs (supported browsers) */
+p { text-wrap: pretty; }
